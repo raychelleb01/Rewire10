@@ -1,4 +1,4 @@
-const CACHE_NAME = 'rewire10-v2';
+const CACHE_NAME = 'rewire10-v3';
 const ASSETS = ['./', './index.html', './manifest.json'];
 
 self.addEventListener('install', (event) => {

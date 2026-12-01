@@ -14,7 +14,6 @@
       --surface: #ffffff;
       --surface-alt: #f1f5f3;
       --border: #d1dbd5;
-      --border-strong: #111814;
       --text: #0f1713;
       --muted: #4b5b52;
       --green: #15803d;
@@ -23,13 +22,7 @@
       --black: #0f1713;
       --white: #ffffff;
     }
-
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
+    * { box-sizing: border-box; margin: 0; padding: 0; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
       background: var(--bg);
@@ -37,12 +30,7 @@
       line-height: 1.5;
       padding: 18px 14px 48px;
     }
-
-    .app {
-      max-width: 680px;
-      margin: 0 auto;
-    }
-
+    .app { max-width: 680px; margin: 0 auto; }
     header {
       background: var(--black);
       color: var(--white);
@@ -51,7 +39,6 @@
       margin-bottom: 16px;
       border-bottom: 4px solid var(--green);
     }
-
     .brand-tag {
       display: inline-block;
       font-size: 0.72rem;
@@ -64,20 +51,8 @@
       border-radius: 999px;
       margin-bottom: 8px;
     }
-
-    h1 {
-      font-size: 1.5rem;
-      line-height: 1.2;
-      font-weight: 800;
-      color: var(--white);
-    }
-
-    .subtitle {
-      font-size: 0.9rem;
-      color: #d1dbd5;
-      margin-top: 4px;
-    }
-
+    h1 { font-size: 1.5rem; line-height: 1.2; font-weight: 800; color: var(--white); }
+    .subtitle { font-size: 0.9rem; color: #d1dbd5; margin-top: 4px; }
     .card {
       background: var(--surface);
       border: 1px solid var(--border);
@@ -86,7 +61,6 @@
       margin-bottom: 16px;
       box-shadow: 0 2px 8px rgba(15, 23, 19, 0.04);
     }
-
     .card-header {
       display: flex;
       justify-content: space-between;
@@ -95,13 +69,7 @@
       margin-bottom: 14px;
       flex-wrap: wrap;
     }
-
-    h2 {
-      font-size: 1.1rem;
-      font-weight: 700;
-      color: var(--black);
-    }
-
+    h2 { font-size: 1.1rem; font-weight: 700; color: var(--black); }
     .badge {
       font-size: 0.78rem;
       font-weight: 700;
@@ -111,7 +79,6 @@
       color: var(--green-dark);
       border: 1px solid #86efac;
     }
-
     .phase-banner {
       background: var(--surface-alt);
       border-left: 4px solid var(--green);
@@ -119,19 +86,8 @@
       padding: 12px 14px;
       margin-bottom: 16px;
     }
-
-    .phase-name {
-      font-size: 0.95rem;
-      font-weight: 700;
-      color: var(--green-dark);
-    }
-
-    .phase-desc {
-      font-size: 0.85rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-
+    .phase-name { font-size: 0.95rem; font-weight: 700; color: var(--green-dark); }
+    .phase-desc { font-size: 0.85rem; color: var(--muted); margin-top: 2px; }
     .timer-layout {
       display: grid;
       grid-template-columns: 1fr;
@@ -140,7 +96,6 @@
       justify-items: center;
       text-align: center;
     }
-
     .breath-ring {
       width: 170px;
       height: 170px;
@@ -154,47 +109,12 @@
       transition: transform 0.6s ease, background-color 0.4s ease;
       padding: 12px;
     }
-
-    .breath-ring.inhale {
-      transform: scale(1.06);
-      background: #bbf7d0;
-    }
-
-    .breath-ring.exhale {
-      transform: scale(0.94);
-      background: var(--surface-alt);
-    }
-
-    .breath-cue {
-      font-size: 0.95rem;
-      font-weight: 800;
-      color: var(--green-dark);
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-    }
-
-    .breath-count {
-      font-size: 0.82rem;
-      color: var(--muted);
-      margin-top: 2px;
-    }
-
-    .clock {
-      font-size: 2.6rem;
-      font-weight: 800;
-      font-variant-numeric: tabular-nums;
-      color: var(--black);
-      letter-spacing: 0.03em;
-    }
-
-    .controls {
-      display: flex;
-      gap: 10px;
-      flex-wrap: wrap;
-      justify-content: center;
-      margin-top: 6px;
-    }
-
+    .breath-ring.inhale { transform: scale(1.06); background: #bbf7d0; }
+    .breath-ring.exhale { transform: scale(0.94); background: var(--surface-alt); }
+    .breath-cue { font-size: 0.95rem; font-weight: 800; color: var(--green-dark); text-transform: uppercase; letter-spacing: 0.05em; }
+    .breath-count { font-size: 0.82rem; color: var(--muted); margin-top: 2px; }
+    .clock { font-size: 2.6rem; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--black); letter-spacing: 0.03em; }
+    .controls { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; margin-top: 6px; }
     button {
       font-family: inherit;
       font-size: 0.92rem;
@@ -203,121 +123,368 @@
       border-radius: 10px;
       border: 1.5px solid var(--black);
       cursor: pointer;
-      transition: background-color 0.15s ease, color 0.15s ease, opacity 0.15s ease;
     }
-
-    button:active {
-      opacity: 0.88;
-    }
-
-    .btn-primary {
-      background: var(--green);
-      border-color: var(--green-dark);
-      color: var(--white);
-    }
-
-    .btn-primary:hover {
-      background: var(--green-dark);
-    }
-
-    .btn-secondary {
-      background: var(--white);
-      color: var(--black);
-    }
-
-    .btn-secondary:hover {
-      background: var(--surface-alt);
-    }
-
-    .status-note {
-      font-size: 0.8rem;
-      color: var(--muted);
-      margin-top: 8px;
-      min-height: 1.2em;
-    }
-
-    .week-block {
-      margin-bottom: 14px;
-    }
-
-    .week-title {
-      font-size: 0.82rem;
-      font-weight: 700;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--muted);
-      margin-bottom: 8px;
-    }
-
-    .days-grid {
-      display: grid;
-      grid-template-columns: repeat(7, 1fr);
-      gap: 6px;
-    }
-
-    .day-btn {
-      padding: 8px 4px;
-      font-size: 0.85rem;
-      font-weight: 700;
-      border-radius: 8px;
-      border: 1.5px solid var(--border);
-      background: var(--white);
-      color: var(--black);
-      text-align: center;
-    }
-
-    .day-btn.completed {
-      background: var(--green);
-      border-color: var(--green-dark);
-      color: var(--white);
-    }
-
-    .day-btn.selected {
-      outline: 2.5px solid var(--black);
-      outline-offset: 1px;
-    }
-
-    .day-editor {
-      border-top: 1px solid var(--border);
-      padding-top: 14px;
-      margin-top: 8px;
-    }
-
-    .field-label {
-      display: block;
-      font-size: 0.84rem;
-      font-weight: 700;
-      color: var(--black);
-      margin-bottom: 6px;
-    }
-
-    .window-pills {
-      display: flex;
-      gap: 8px;
-      flex-wrap: wrap;
-      margin-bottom: 14px;
-    }
-
-    .pill-btn {
-      font-size: 0.82rem;
-      padding: 7px 12px;
-      border-radius: 999px;
-      border: 1.5px solid var(--border);
-      background: var(--white);
-      color: var(--black);
-    }
-
-    .pill-btn.active {
-      background: var(--black);
-      border-color: var(--black);
-      color: var(--white);
-    }
-
+    button:active { opacity: 0.88; }
+    .btn-primary { background: var(--green); border-color: var(--green-dark); color: var(--white); }
+    .btn-secondary { background: var(--white); color: var(--black); }
+    .status-note { font-size: 0.8rem; color: var(--muted); margin-top: 8px; min-height: 1.2em; }
+    .week-block { margin-bottom: 14px; }
+    .week-title { font-size: 0.82rem; font-weight: 700; text-transform: uppercase; letter-spacing: 0.05em; color: var(--muted); margin-bottom: 8px; }
+    .days-grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: 6px; }
+    .day-btn { padding: 8px 4px; font-size: 0.85rem; font-weight: 700; border-radius: 8px; border: 1.5px solid var(--border); background: var(--white); color: var(--black); text-align: center; }
+    .day-btn.completed { background: var(--green); border-color: var(--green-dark); color: var(--white); }
+    .day-btn.selected { outline: 2.5px solid var(--black); outline-offset: 1px; }
+    .day-editor { border-top: 1px solid var(--border); padding-top: 14px; margin-top: 8px; }
+    .field-label { display: block; font-size: 0.84rem; font-weight: 700; color: var(--black); margin-bottom: 6px; }
+    .window-pills { display: flex; gap: 8px; flex-wrap: wrap; margin-bottom: 14px; }
+    .pill-btn { font-size: 0.82rem; padding: 7px 12px; border-radius: 999px; border: 1.5px solid var(--border); background: var(--white); color: var(--black); }
+    .pill-btn.active { background: var(--black); border-color: var(--black); color: var(--white); }
     input[type="text"] {
       width: 100%;
       padding: 10px 12px;
       font-size: 0.92rem;
       font-family: inherit;
       color: var(--text);
-      background: var(--white
-      
+      background: var(--white);
+      border: 1.5px solid var(--border);
+      border-radius: 10px;
+      margin-bottom: 14px;
+    }
+    input[type="text"]:focus { outline: none; border-color: var(--green); }
+    .editor-actions { display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }
+    footer { text-align: center; font-size: 0.78rem; color: var(--muted); margin-top: 10px; }
+  </style>
+</head>
+<body>
+  <div class="app">
+    <header>
+      <span class="brand-tag">Rewire10 • Daily Reset</span>
+      <h1>10-Minute Nervous System Reset</h1>
+      <p class="subtitle">Heart Coherence, Gratitude &amp; Mental Rehearsal — 21-Day Habit Tracker</p>
+    </header>
+
+    <section class="card" aria-label="10-Minute Session Timer">
+      <div class="card-header">
+        <h2>Session Timer</h2>
+        <span class="badge" id="streakBadge">0 / 21 Days Completed</span>
+      </div>
+      <div class="phase-banner">
+        <div class="phase-name" id="phaseTitle">Phase 1: Heart Coherence (00:00–03:20)</div>
+        <div class="phase-desc" id="phaseDesc">Slow, steady 5-second inhale and 5-second exhale to settle mental noise.</div>
+      </div>
+      <div class="timer-layout">
+        <div class="breath-ring" id="breathRing">
+          <div class="breath-cue" id="breathCue">Inhale</div>
+          <div class="breath-count" id="breathCount">5s</div>
+        </div>
+        <div>
+          <div class="clock" id="clockDisplay">10:00</div>
+          <div class="controls">
+            <button type="button" class="btn-primary" id="startPauseBtn">Start</button>
+            <button type="button" class="btn-secondary" id="resetBtn">Reset</button>
+            <button type="button" class="btn-secondary" id="chimeTestBtn">Test Chime</button>
+          </div>
+          <div class="status-note" id="wakeStatus">Screen stays awake automatically during active sessions.</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="card" aria-label="21-Day Streak Map">
+      <div class="card-header">
+        <h2>21-Day Streak Map</h2>
+        <span class="badge" id="selectedDayLabel">Day 1 of 21</span>
+      </div>
+      <div id="weeksContainer"></div>
+      <div class="day-editor">
+        <span class="field-label">Session Time Window</span>
+        <div class="window-pills" id="windowPills">
+          <button type="button" class="pill-btn active" data-window="Morning">Morning</button>
+          <button type="button" class="pill-btn" data-window="Midday">Midday</button>
+          <button type="button" class="pill-btn" data-window="Evening">Evening</button>
+        </div>
+        <label class="field-label" for="dailyNoteInput">1-Sentence Daily Win or Shift</label>
+        <input type="text" id="dailyNoteInput" maxlength="220" placeholder="One calm shift or win from today's reset..." />
+        <div class="editor-actions">
+          <button type="button" class="btn-primary" id="toggleDoneBtn">Mark Day Complete</button>
+          <button type="button" class="btn-secondary" id="saveNoteBtn">Save Note</button>
+        </div>
+      </div>
+    </section>
+    <footer>Rewire10 PWA • Progress saved locally on this device</footer>
+  </div>
+    <script>
+    const STORAGE_KEY = 'rewire10_state';
+    const TOTAL_SECONDS = 600;
+    const BREATH_CYCLE = 10;
+
+    const PHASES = [
+      { start: 0, end: 200, title: 'Phase 1: Heart Coherence (00:00–03:20)', desc: 'Slow, steady 5-second inhale and 5-second exhale to settle mental noise.' },
+      { start: 200, end: 400, title: 'Phase 2: Elevated Gratitude (03:20–06:40)', desc: 'Feel genuine appreciation for what is working and what is already unfolding.' },
+      { start: 400, end: 600, title: 'Phase 3: Mental Rehearsal & Neutrality (06:40–10:00)', desc: 'Rehearse a calm, steady response to today’s demands without tension.' }
+    ];
+
+    function createDefaultState() {
+      const days = {};
+      for (let d = 1; d <= 21; d++) days[d] = { completed: false, window: 'Morning', note: '' };
+      return { selectedDay: 1, days };
+    }
+
+    function loadState() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (!raw) return createDefaultState();
+        const parsed = JSON.parse(raw);
+        const base = createDefaultState();
+        if (Number.isInteger(parsed.selectedDay) && parsed.selectedDay >= 1 && parsed.selectedDay <= 21) base.selectedDay = parsed.selectedDay;
+        if (parsed.days && typeof parsed.days === 'object') {
+          for (let d = 1; d <= 21; d++) {
+            if (parsed.days[d]) {
+              base.days[d] = {
+                completed: Boolean(parsed.days[d].completed),
+                window: ['Morning', 'Midday', 'Evening'].includes(parsed.days[d].window) ? parsed.days[d].window : 'Morning',
+                note: typeof parsed.days[d].note === 'string' ? parsed.days[d].note : ''
+              };
+            }
+          }
+        }
+        return base;
+      } catch (_) { return createDefaultState(); }
+    }
+
+    let state = loadState();
+    let elapsedSeconds = 0, isRunning = false, timerInterval = null, lastPhaseIndex = 0, wakeLockSentinel = null, audioCtx = null;
+
+    const clockDisplay = document.getElementById('clockDisplay');
+    const startPauseBtn = document.getElementById('startPauseBtn');
+    const resetBtn = document.getElementById('resetBtn');
+    const chimeTestBtn = document.getElementById('chimeTestBtn');
+    const phaseTitle = document.getElementById('phaseTitle');
+    const phaseDesc = document.getElementById('phaseDesc');
+    const breathRing = document.getElementById('breathRing');
+    const breathCue = document.getElementById('breathCue');
+    const breathCount = document.getElementById('breathCount');
+    const wakeStatus = document.getElementById('wakeStatus');
+    const streakBadge = document.getElementById('streakBadge');
+    const selectedDayLabel = document.getElementById('selectedDayLabel');
+    const weeksContainer = document.getElementById('weeksContainer');
+    const windowPills = document.getElementById('windowPills');
+    const dailyNoteInput = document.getElementById('dailyNoteInput');
+    const toggleDoneBtn = document.getElementById('toggleDoneBtn');
+    const saveNoteBtn = document.getElementById('saveNoteBtn');
+
+    function saveState() {
+      try { localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); } catch (_) {}
+    }
+
+    function playChime(freq = 528, duration = 0.65) {
+      try {
+        const AudioContextClass = window.AudioContext || window.webkitAudioContext;
+        if (!AudioContextClass) return;
+        if (!audioCtx) audioCtx = new AudioContextClass();
+        if (audioCtx.state === 'suspended') audioCtx.resume();
+        const now = audioCtx.currentTime;
+        const osc = audioCtx.createOscillator();
+        const gain = audioCtx.createGain();
+        osc.type = 'sine';
+        osc.frequency.setValueAtTime(freq, now);
+        gain.gain.setValueAtTime(0.001, now);
+        gain.gain.exponentialRampToValueAtTime(0.14, now + 0.05);
+        gain.gain.exponentialRampToValueAtTime(0.0008, now + duration);
+        osc.connect(gain);
+        gain.connect(audioCtx.destination);
+        osc.start(now);
+        osc.stop(now + duration + 0.02);
+      } catch (_) {}
+    }
+
+    async function requestWakeLock() {
+      try {
+        if ('wakeLock' in navigator && typeof navigator.wakeLock.request === 'function') {
+          if (!wakeLockSentinel) {
+            wakeLockSentinel = await navigator.wakeLock.request('screen');
+            wakeStatus.textContent = 'Screen wake lock active — display stays awake.';
+            wakeLockSentinel.addEventListener('release', () => {
+              wakeLockSentinel = null;
+              if (isRunning) wakeStatus.textContent = 'Wake lock paused; will re-acquire when active.';
+            });
+          }
+        } else {
+          wakeStatus.textContent = 'Wake lock not supported on this browser; keep screen awake manually if needed.';
+        }
+      } catch (_) {
+        wakeStatus.textContent = 'Wake lock unavailable in current mode; timer continues normally.';
+      }
+    }
+
+    async function releaseWakeLock() {
+      try {
+        if (wakeLockSentinel) { await wakeLockSentinel.release(); wakeLockSentinel = null; }
+      } catch (_) { wakeLockSentinel = null; }
+      if (!isRunning) wakeStatus.textContent = 'Screen stays awake automatically during active sessions.';
+    }
+
+    function formatRemaining(sec) {
+      const rem = Math.max(0, TOTAL_SECONDS - sec);
+      return `${String(Math.floor(rem / 60)).padStart(2, '0')}:${String(rem % 60).padStart(2, '0')}`;
+    }
+
+    function getCurrentPhaseIndex(sec) {
+      return sec < 200 ? 0 : (sec < 400 ? 1 : 2);
+    }
+
+    function updateTimerUI() {
+      clockDisplay.textContent = formatRemaining(elapsedSeconds);
+      startPauseBtn.textContent = isRunning ? 'Pause' : (elapsedSeconds > 0 ? 'Resume' : 'Start');
+      const phase = PHASES[getCurrentPhaseIndex(elapsedSeconds)];
+      phaseTitle.textContent = phase.title;
+      phaseDesc.textContent = phase.desc;
+      const cyclePos = elapsedSeconds % BREATH_CYCLE;
+      if (cyclePos < 5) {
+        breathCue.textContent = 'Inhale';
+        breathCount.textContent = `${cyclePos + 1}s / 5s`;
+        breathRing.classList.add('inhale');
+        breathRing.classList.remove('exhale');
+      } else {
+        breathCue.textContent = 'Exhale';
+        breathCount.textContent = `${cyclePos - 4}s / 5s`;
+        breathRing.classList.add('exhale');
+        breathRing.classList.remove('inhale');
+      }
+    }
+
+    function tick() {
+      if (!isRunning) return;
+      elapsedSeconds += 1;
+      if (elapsedSeconds >= TOTAL_SECONDS) {
+        elapsedSeconds = TOTAL_SECONDS;
+        isRunning = false;
+        clearInterval(timerInterval);
+        timerInterval = null;
+        playChime(660, 0.9);
+        releaseWakeLock();
+        const dayObj = state.days[state.selectedDay];
+        if (dayObj && !dayObj.completed) { dayObj.completed = true; saveState(); renderStreakMap(); }
+        updateTimerUI();
+        wakeStatus.textContent = `Session complete! Day ${state.selectedDay} marked complete.`;
+        return;
+      }
+      const newPhaseIdx = getCurrentPhaseIndex(elapsedSeconds);
+      if (newPhaseIdx !== lastPhaseIndex) { lastPhaseIndex = newPhaseIdx; playChime(528, 0.65); }
+      updateTimerUI();
+    }
+
+    async function startSession() {
+      if (isRunning) return;
+      if (elapsedSeconds >= TOTAL_SECONDS) elapsedSeconds = 0;
+      isRunning = true;
+      lastPhaseIndex = getCurrentPhaseIndex(elapsedSeconds);
+      playChime(440, 0.45);
+      await requestWakeLock();
+      updateTimerUI();
+      clearInterval(timerInterval);
+      timerInterval = setInterval(tick, 1000);
+    }
+
+    async function pauseSession() {
+      isRunning = false;
+      clearInterval(timerInterval);
+      timerInterval = null;
+      await releaseWakeLock();
+      updateTimerUI();
+    }
+
+    async function resetSession() {
+      isRunning = false;
+      clearInterval(timerInterval);
+      timerInterval = null;
+      elapsedSeconds = 0;
+      lastPhaseIndex = 0;
+      await releaseWakeLock();
+      updateTimerUI();
+    }
+
+    function renderStreakMap() {
+      let completedCount = 0;
+      for (let d = 1; d <= 21; d++) if (state.days[d] && state.days[d].completed) completedCount += 1;
+      streakBadge.textContent = `${completedCount} / 21 Days Completed`;
+
+      const currentDay = state.selectedDay;
+      const dayData = state.days[currentDay] || { completed: false, window: 'Morning', note: '' };
+      selectedDayLabel.textContent = `Day ${currentDay} of 21`;
+      toggleDoneBtn.textContent = dayData.completed ? 'Completed (Undo)' : 'Mark Day Complete';
+      dailyNoteInput.value = dayData.note || '';
+
+      windowPills.querySelectorAll('.pill-btn').forEach((btn) => {
+        btn.classList.toggle('active', btn.dataset.window === dayData.window);
+      });
+
+      weeksContainer.innerHTML = '';
+      for (let w = 0; w < 3; w++) {
+        const startDay = w * 7 + 1;
+        const endDay = startDay + 6;
+        const block = document.createElement('div');
+        block.className = 'week-block';
+
+        const title = document.createElement('div');
+        title.className = 'week-title';
+        title.textContent = 'Week ' + (w + 1) + ' (Days ' + startDay + '–' + endDay + ')';
+        block.appendChild(title);
+
+        const grid = document.createElement('div');
+        grid.className = 'days-grid';
+
+        for (let d = startDay; d <= endDay; d++) {
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'day-btn';
+          if (state.days[d] && state.days[d].completed) btn.classList.add('completed');
+          if (d === currentDay) btn.classList.add('selected');
+          btn.textContent = String(d);
+          btn.addEventListener('click', () => { state.selectedDay = d; saveState(); renderStreakMap(); });
+          grid.appendChild(btn);
+        }
+        block.appendChild(grid);
+        weeksContainer.appendChild(block);
+      }
+    }
+
+    startPauseBtn.addEventListener('click', () => isRunning ? pauseSession() : startSession());
+    resetBtn.addEventListener('click', () => resetSession());
+    chimeTestBtn.addEventListener('click', () => playChime(528, 0.65));
+
+    windowPills.addEventListener('click', (e) => {
+      const btn = e.target.closest('.pill-btn');
+      if (!btn) return;
+      state.days[state.selectedDay].window = btn.dataset.window;
+      saveState();
+      renderStreakMap();
+    });
+
+    saveNoteBtn.addEventListener('click', () => {
+      state.days[state.selectedDay].note = dailyNoteInput.value.trim();
+      saveState();
+      saveNoteBtn.textContent = 'Saved';
+      setTimeout(() => { saveNoteBtn.textContent = 'Save Note'; }, 1200);
+    });
+
+    toggleDoneBtn.addEventListener('click', () => {
+      const current = state.days[state.selectedDay];
+      current.completed = !current.completed;
+      current.note = dailyNoteInput.value.trim();
+      saveState();
+      renderStreakMap();
+    });
+
+    document.addEventListener('visibilitychange', () => {
+      if (document.visibilityState === 'visible' && isRunning) requestWakeLock();
+    });
+
+    if ('serviceWorker' in navigator) {
+      window.addEventListener('load', () => navigator.serviceWorker.register('./sw.js').catch(() => {}));
+    }
+
+    updateTimerUI();
+    renderStreakMap();
+  </script>
+</body>
+</html>
